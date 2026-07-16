@@ -1,0 +1,99 @@
+{
+  "version": "1.2",
+  "title": "Marketplace Survival",
+  "description": "Reply faster without repeatedly typing the same text. Marketplace Survival: 10 ready-to-send replies you can import into Text Expander in one tap.",
+  "tags": [
+    {
+      "id": 1,
+      "title": "Marketplace",
+      "color_index": 4
+    },
+    {
+      "id": 2,
+      "title": "Shipping",
+      "color_index": 3
+    },
+    {
+      "id": 3,
+      "title": "Closing",
+      "color_index": 2
+    },
+    {
+      "id": 4,
+      "title": "Support",
+      "color_index": 6
+    }
+  ],
+  "replies": [
+    {
+      "title": "Still available",
+      "text": "Yes, it's still available!",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 0
+    },
+    {
+      "title": "Condition",
+      "text": "It's in great condition, barely used.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 1
+    },
+    {
+      "title": "Ask location",
+      "text": "What area are you located in?",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 2
+    },
+    {
+      "title": "Hold price",
+      "text": "I can do 1,200 kr, that's my best price.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 3
+    },
+    {
+      "title": "Delivery quote",
+      "text": "Sure — delivery would be 4,900 kr.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 4
+    },
+    {
+      "title": "Offer pickup",
+      "text": "Pickup is easiest, when works for you?",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 5
+    },
+    {
+      "title": "Ship time",
+      "text": "Shipping usually takes 3–5 business days.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 6
+    },
+    {
+      "title": "Hold 24h",
+      "text": "I can hold it for 24 hours, no problem.",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 7
+    },
+    {
+      "title": "Payment",
+      "text": "I take Swish or cash on pickup.",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 8
+    },
+    {
+      "title": "Thank you",
+      "text": "Thanks so much, talk soon!",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 9
+    }
+  ]
+}

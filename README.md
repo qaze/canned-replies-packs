@@ -8,8 +8,16 @@ A **pack** is a single JSON file: a themed set of replies, optionally organized 
 
 | Pack | What's inside |
 |---|---|
-| [Developer PR Review](packs/developer-pr-review.json) | Review comments you type every day — nits, blockers, approvals, "please add a test" |
-| [Customer Support for Indie Devs](packs/customer-support-indie-devs.json) | Bug reports, refunds, feature requests, App Store review replies |
+| [AI Assistant Prompts](packs/ai-assistant-prompts.json) | Reusable prompt shells for summarizing, rewriting, planning, decisions, meetings, email, analysis, and quality checks with clipboard-aware inputs. |
+| [Brainrot Replies](packs/brainrot-reply-pack.json) | React to anything with peak internet brainrot. 95 ready-to-send replies — aura, cooked, unc status, Italian brainrot and more — importable into Text Expander in one tap. |
+| [Corporate Brainrot](packs/corporate-brainrot.json) | Workplace-safe replies mixing office jargon, meeting fatigue, async energy, soft pushback, and lightly absurd corporate humor. |
+| [Customer Support for Indie Developers](packs/customer-support-indie-devs.json) | Practical support replies for app makers covering troubleshooting, bug reports, refunds, feature requests, escalation, app reviews, and closing loops. |
+| [Dating App Replies](packs/dating-app-replies.json) | Respectful dating app openers, questions, scheduling snippets, safety boundaries, follow-ups, and kind rejection messages. |
+| [Developer PR Review](packs/developer-pr-review.json) | Reusable developer communication snippets for pull requests, review comments, standups, bugs, testing, releases, and incidents. |
+| [Introvert Survival](packs/introvert-survival.json) | Warm boundary-setting replies for declining plans, delayed messages, phone calls, social battery, rescheduling, and leaving early. |
+| [Marketplace Survival](packs/marketplace-survival.json) | Reply faster without repeatedly typing the same text. Marketplace Survival: 10 ready-to-send replies you can import into Text Expander in one tap. |
+| [Parent Brainrot Translator](packs/parent-brainrot-translator.json) | Parent-friendly teen slang snippets with paired use-it and explain-it replies for aura, cooked, no cap, rizz, delulu, lock in, and more. |
+| [Reaction Pack](packs/reaction-pack.json) | Short reusable chat reactions for agreement, disbelief, approval, disapproval, awkwardness, chaos, congratulations, and sympathy. |
 
 More packs with previews: **[cannedreplies.app/packs](https://cannedreplies.app/packs/?ct=github)**
 

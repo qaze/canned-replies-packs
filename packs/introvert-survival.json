@@ -1,0 +1,259 @@
+{
+  "version": "1.2",
+  "title": "Introvert Survival",
+  "description": "Warm boundary-setting replies for declining plans, delayed messages, phone calls, social battery, rescheduling, and leaving early.",
+  "tags": [
+    {
+      "id": 1,
+      "title": "Declining Plans",
+      "color_index": 5
+    },
+    {
+      "id": 2,
+      "title": "Delayed Replies",
+      "color_index": 6
+    },
+    {
+      "id": 3,
+      "title": "Phone Calls",
+      "color_index": 2
+    },
+    {
+      "id": 4,
+      "title": "Social Battery",
+      "color_index": 3
+    },
+    {
+      "id": 5,
+      "title": "Rescheduling",
+      "color_index": 9
+    },
+    {
+      "id": 6,
+      "title": "Boundaries",
+      "color_index": 14
+    },
+    {
+      "id": 7,
+      "title": "Leaving Early",
+      "color_index": 10
+    },
+    {
+      "id": 8,
+      "title": "Low Key Hangout",
+      "color_index": 19
+    }
+  ],
+  "replies": [
+    {
+      "title": "Sit This Out",
+      "text": "Thanks for inviting me. I'm going to sit this one out, but I hope you have a really lovely time.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 0
+    },
+    {
+      "title": "Quiet Night",
+      "text": "I'm not up for plans tonight, but I'm grateful you thought of me.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 1
+    },
+    {
+      "title": "Nothing Personal",
+      "text": "I'm going to pass this time. Nothing personal at all; I just need a quieter evening.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 2
+    },
+    {
+      "title": "No Bandwidth",
+      "text": "That sounds fun, but I don't have the social bandwidth for it right now.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 3
+    },
+    {
+      "title": "Recharge",
+      "text": "I'm going to stay in and recharge tonight. Please enjoy it for me.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 4
+    },
+    {
+      "title": "Hear How It Goes",
+      "text": "I can't make it, but I'd love to hear how it goes.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 5
+    },
+    {
+      "title": "Appreciate Invite",
+      "text": "I'm going to decline, but I really appreciate the invite.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 6
+    },
+    {
+      "title": "Low Key Weekend",
+      "text": "I'm keeping my weekend very low-key, so I'm going to pass.",
+      "type": "text",
+      "group": 8,
+      "sorting_key": 7
+    },
+    {
+      "title": "Slow Reply",
+      "text": "Sorry for the slow reply. I needed some offline time and am catching up now.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 8
+    },
+    {
+      "title": "Not Ignoring",
+      "text": "I didn't mean to leave you hanging. My brain needed a little quiet, but I'm here now.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 9
+    },
+    {
+      "title": "Patience",
+      "text": "Thanks for your patience. I've been slower on messages than usual.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 10
+    },
+    {
+      "title": "Reset Reply",
+      "text": "I saw this and meant to answer sooner. I needed a reset before replying properly.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 11
+    },
+    {
+      "title": "Text Backlog",
+      "text": "I'm a bit text-backlogged, but I didn't want you to think I was ignoring you.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 12
+    },
+    {
+      "title": "Text Instead",
+      "text": "I'm not great with spontaneous calls. Could we text instead?",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 13
+    },
+    {
+      "title": "Plan Call",
+      "text": "I can talk, but I'd do better if we planned a time.",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 14
+    },
+    {
+      "title": "No Call Headspace",
+      "text": "I'm not in a phone-call headspace right now. Can you send it here?",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 15
+    },
+    {
+      "title": "Calls Light",
+      "text": "I'm keeping calls light today, but I can reply by message.",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 16
+    },
+    {
+      "title": "Quick Call",
+      "text": "Could we make this a quick call? I'm a little socially tapped out.",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 17
+    },
+    {
+      "title": "Low Battery",
+      "text": "I'm running low on social battery, so I'm going to take a quiet night.",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 18
+    },
+    {
+      "title": "Full Day",
+      "text": "I had a fuller day than expected and need to recharge.",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 19
+    },
+    {
+      "title": "Want Present",
+      "text": "I want to be present when I see you, and tonight I don't think I can be.",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 20
+    },
+    {
+      "title": "Bow Out",
+      "text": "My energy is lower than I hoped, so I'm going to bow out.",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 21
+    },
+    {
+      "title": "At Capacity",
+      "text": "I'm at capacity today, but I care and I'm not upset.",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 22
+    },
+    {
+      "title": "Move Day",
+      "text": "Could we move this to another day? I want to actually enjoy it, not just show up depleted.",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 23
+    },
+    {
+      "title": "Need Reschedule",
+      "text": "I need to reschedule. I'm sorry for the shift, and I'd still like to make it happen.",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 24
+    },
+    {
+      "title": "Find Quiet Time",
+      "text": "Today got away from me. Can we find a quieter time soon?",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 25
+    },
+    {
+      "title": "Protect Downtime",
+      "text": "I'm going to protect my downtime tonight, but I'd be happy to plan something smaller soon.",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 26
+    },
+    {
+      "title": "Not Overcommit",
+      "text": "I'm trying to be better about not overcommitting, so I'm going to say no this time.",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 27
+    },
+    {
+      "title": "Come Briefly",
+      "text": "I may head out early, but I'd still love to come for a little while.",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 28
+    },
+    {
+      "title": "Slip Out",
+      "text": "I'm going to slip out now while I still have energy. Thank you for having me.",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 29
+    }
+  ]
+}

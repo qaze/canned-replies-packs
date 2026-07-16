@@ -1,0 +1,724 @@
+{
+  "version": "1.2",
+  "title": "Brainrot Replies",
+  "description": "React to anything with peak internet brainrot. 95 ready-to-send replies — aura, cooked, unc status, Italian brainrot and more — importable into Text Expander in one tap.",
+  "tags": [
+    {
+      "id": 1,
+      "title": "Brainrot Reactions",
+      "color_index": 2
+    },
+    {
+      "id": 2,
+      "title": "Aura Economy",
+      "color_index": 16
+    },
+    {
+      "id": 3,
+      "title": "Locked In / Cooked",
+      "color_index": 4
+    },
+    {
+      "id": 4,
+      "title": "Unc Status",
+      "color_index": 11
+    },
+    {
+      "id": 5,
+      "title": "Italian Brainrot",
+      "color_index": 6
+    },
+    {
+      "id": 6,
+      "title": "67 / Number Chaos",
+      "color_index": 12
+    },
+    {
+      "id": 7,
+      "title": "Random Brainrot",
+      "color_index": 8
+    },
+    {
+      "id": 8,
+      "title": "Skibidi & Ohio",
+      "color_index": 3
+    },
+    {
+      "id": 9,
+      "title": "Rizz & Glazing",
+      "color_index": 14
+    },
+    {
+      "id": 10,
+      "title": "Looksmaxxing",
+      "color_index": 10
+    }
+  ],
+  "replies": [
+    {
+      "title": "What the sigma",
+      "text": "what the sigma",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 0
+    },
+    {
+      "title": "Actual brainrot",
+      "text": "actual brainrot",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 1
+    },
+    {
+      "title": "Peak brainrot",
+      "text": "this is peak brainrot",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 2
+    },
+    {
+      "title": "Brain fully rotted",
+      "text": "my brain is fully rotted",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 3
+    },
+    {
+      "title": "Not clocking",
+      "text": "it’s not clocking to you",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 4
+    },
+    {
+      "title": "Clocked it",
+      "text": "wait… you clocked it",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 5
+    },
+    {
+      "title": "Cinema",
+      "text": "absolute cinema",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 6
+    },
+    {
+      "title": "This changed me",
+      "text": "this permanently altered my brain chemistry",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 7
+    },
+    {
+      "title": "No thoughts",
+      "text": "no thoughts, only brainrot",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 8
+    },
+    {
+      "title": "Delete this",
+      "text": "delete this before it reaches the children",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 9
+    },
+    {
+      "title": "Algorithm damage",
+      "text": "the algorithm has done irreversible damage",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 10
+    },
+    {
+      "title": "Too online",
+      "text": "we may be too online",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 11
+    },
+    {
+      "title": "Lore required",
+      "text": "you need at least three seasons of lore to understand this",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 12
+    },
+    {
+      "title": "Explain nothing",
+      "text": "I understand everything. I will explain nothing.",
+      "type": "text",
+      "group": 1,
+      "sorting_key": 13
+    },
+    {
+      "title": "+1000 aura",
+      "text": "+1000 aura",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 14
+    },
+    {
+      "title": "-1000 aura",
+      "text": "-1000 aura",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 15
+    },
+    {
+      "title": "Infinite aura",
+      "text": "infinite aura, unfortunately",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 16
+    },
+    {
+      "title": "Aura detected",
+      "text": "aura detected",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 17
+    },
+    {
+      "title": "Aura farming",
+      "text": "bro is aura farming",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 18
+    },
+    {
+      "title": "Caught farming",
+      "text": "caught aura farming in 4K",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 19
+    },
+    {
+      "title": "Natural aura",
+      "text": "that wasn’t aura farming. that was natural aura.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 20
+    },
+    {
+      "title": "Aura bankruptcy",
+      "text": "aura bankruptcy",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 21
+    },
+    {
+      "title": "Aura restored",
+      "text": "aura successfully restored",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 22
+    },
+    {
+      "title": "Aura audit",
+      "text": "we need to conduct an aura audit",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 23
+    },
+    {
+      "title": "Final score",
+      "text": "final aura score: %%RANDOM:+10|+100|+1000|-10|-100|-1000|infinite%%",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 24
+    },
+    {
+      "title": "Risky move",
+      "text": "high-risk, high-aura move",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 25
+    },
+    {
+      "title": "Zero effort aura",
+      "text": "effortless. devastating. generational aura.",
+      "type": "text",
+      "group": 2,
+      "sorting_key": 26
+    },
+    {
+      "title": "Locked in",
+      "text": "I’m locked in",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 27
+    },
+    {
+      "title": "Lock in",
+      "text": "lock in twin",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 28
+    },
+    {
+      "title": "Stay locked",
+      "text": "stay locked in",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 29
+    },
+    {
+      "title": "We are cooked",
+      "text": "we are cooked",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 30
+    },
+    {
+      "title": "Deep fried",
+      "text": "not cooked. deep fried.",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 31
+    },
+    {
+      "title": "Beyond cooked",
+      "text": "we’re beyond cooked at this point",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 32
+    },
+    {
+      "title": "Let him cook",
+      "text": "let him cook",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 33
+    },
+    {
+      "title": "Do not cook",
+      "text": "do NOT let him cook",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 34
+    },
+    {
+      "title": "Cooked successfully",
+      "text": "wait… he cooked",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 35
+    },
+    {
+      "title": "Burned kitchen",
+      "text": "he didn’t cook. he burned down the kitchen.",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 36
+    },
+    {
+      "title": "Crashout warning",
+      "text": "crashout incoming",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 37
+    },
+    {
+      "title": "Generational crashout",
+      "text": "generational crashout",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 38
+    },
+    {
+      "title": "Mission status",
+      "text": "mission status: %%RANDOM:locked in|cooked|deep fried|somehow still alive%%",
+      "type": "text",
+      "group": 3,
+      "sorting_key": 39
+    },
+    {
+      "title": "Unc status",
+      "text": "unc status achieved",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 40
+    },
+    {
+      "title": "Unc behavior",
+      "text": "this is unc behavior",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 41
+    },
+    {
+      "title": "Unc lore",
+      "text": "unc is telling the lore again",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 42
+    },
+    {
+      "title": "Back in my day",
+      "text": "back in my day, memes had setup and punchlines",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 43
+    },
+    {
+      "title": "Ancient wisdom",
+      "text": "thank you for the ancient wisdom, unc",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 44
+    },
+    {
+      "title": "Early bedtime",
+      "text": "bro has a bedtime and lower-back pain",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 45
+    },
+    {
+      "title": "Knees cracked",
+      "text": "my knees cracked while reading this",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 46
+    },
+    {
+      "title": "Retirement aura",
+      "text": "strong retirement-home aura",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 47
+    },
+    {
+      "title": "Too old",
+      "text": "I’m too old for this lore",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 48
+    },
+    {
+      "title": "Still got aura",
+      "text": "unc still has aura",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 49
+    },
+    {
+      "title": "Unc recovered",
+      "text": "unc status temporarily revoked",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 50
+    },
+    {
+      "title": "Age check",
+      "text": "aura: high. birth year: classified.",
+      "type": "text",
+      "group": 4,
+      "sorting_key": 51
+    },
+    {
+      "title": "Tralalero",
+      "text": "tralalero tralala",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 52
+    },
+    {
+      "title": "Tung Tung",
+      "text": "tung tung tung sahur",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 53
+    },
+    {
+      "title": "Ballerina",
+      "text": "ballerina cappuccina",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 54
+    },
+    {
+      "title": "Chimpanzini",
+      "text": "chimpanzini bananini",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 55
+    },
+    {
+      "title": "Italian detected",
+      "text": "Italian brainrot detected",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 56
+    },
+    {
+      "title": "Character unlocked",
+      "text": "new brainrot character unlocked",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 57
+    },
+    {
+      "title": "Boss battle",
+      "text": "this feels like an Italian brainrot boss battle",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 58
+    },
+    {
+      "title": "Lore expansion",
+      "text": "the Italian brainrot cinematic universe expands",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 59
+    },
+    {
+      "title": "Choose fighter",
+      "text": "choose your fighter: %%RANDOM:Tralalero Tralala|Tung Tung Tung Sahur|Ballerina Cappuccina|Chimpanzini Bananini%%",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 60
+    },
+    {
+      "title": "Spawn event",
+      "text": "a wild %%RANDOM:Tralalero Tralala|Tung Tung Tung Sahur|Ballerina Cappuccina|Chimpanzini Bananini%% appeared",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 61
+    },
+    {
+      "title": "AI creature",
+      "text": "AI generated a creature and society simply accepted it",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 62
+    },
+    {
+      "title": "Final form",
+      "text": "this isn’t even its final brainrot form",
+      "type": "text",
+      "group": 5,
+      "sorting_key": 63
+    },
+    {
+      "title": "Six seven",
+      "text": "six seven",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 64
+    },
+    {
+      "title": "67",
+      "text": "67",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 65
+    },
+    {
+      "title": "41",
+      "text": "41",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 66
+    },
+    {
+      "title": "Number detected",
+      "text": "someone said a number. you know what happens now.",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 67
+    },
+    {
+      "title": "No meaning",
+      "text": "it means nothing. that’s why it means everything.",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 68
+    },
+    {
+      "title": "Math class over",
+      "text": "math class has been cancelled due to brainrot",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 69
+    },
+    {
+      "title": "Choose number",
+      "text": "team %%RANDOM:67|41|56|61|87%%",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 70
+    },
+    {
+      "title": "Sacred integer",
+      "text": "the sacred integer has been spoken",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 71
+    },
+    {
+      "title": "Number lore",
+      "text": "don’t ask what it means. the number chooses you.",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 72
+    },
+    {
+      "title": "Numeric aura",
+      "text": "numerical aura: %%RANDOM:67|41|infinite|undefined%%",
+      "type": "text",
+      "group": 6,
+      "sorting_key": 73
+    },
+    {
+      "title": "Random reaction",
+      "text": "%%RANDOM:absolute cinema|we are cooked|+1000 aura|what the sigma|unc status achieved|lock in twin%%",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 74
+    },
+    {
+      "title": "Random verdict",
+      "text": "verdict: %%RANDOM:peak|cooked|aura-rich|deep fried|historically significant|not clocking%%",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 75
+    },
+    {
+      "title": "Random status",
+      "text": "current status: %%RANDOM:locked in|brain fully rotted|aura farming|entering unc status|lost in the lore%%",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 76
+    },
+    {
+      "title": "Random entrance",
+      "text": "%%RANDOM:Tralalero Tralala|Tung Tung Tung Sahur|Ballerina Cappuccina%% has entered the chat",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 77
+    },
+    {
+      "title": "Random aura",
+      "text": "aura adjustment: %%RANDOM:+67|+1000|-41|-1000|infinite%%",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 78
+    },
+    {
+      "title": "Emergency reply",
+      "text": "I have no meaningful response, so %%RANDOM:67|what the sigma|absolute cinema|we are cooked%%",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 79
+    },
+    {
+      "title": "Clipboard lore",
+      "text": "new lore just dropped:\n%%CLIPBOARD%%",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 80
+    },
+    {
+      "title": "Reply then cursor",
+      "text": "this is giving %%CURSOR%%",
+      "type": "text",
+      "group": 7,
+      "sorting_key": 81
+    },
+    {
+      "title": "Skibidi",
+      "text": "skibidi",
+      "type": "text",
+      "group": 8,
+      "sorting_key": 82
+    },
+    {
+      "title": "Fanum tax",
+      "text": "bro forgot to pay the Fanum tax",
+      "type": "text",
+      "group": 8,
+      "sorting_key": 83
+    },
+    {
+      "title": "Only in Ohio",
+      "text": "only in Ohio 💀",
+      "type": "text",
+      "group": 8,
+      "sorting_key": 84
+    },
+    {
+      "title": "Fries in bag",
+      "text": "just put the fries in the bag bro",
+      "type": "text",
+      "group": 8,
+      "sorting_key": 85
+    },
+    {
+      "title": "Gyatt",
+      "text": "gyatt",
+      "type": "text",
+      "group": 8,
+      "sorting_key": 86
+    },
+    {
+      "title": "Unspoken rizz",
+      "text": "unspoken rizz",
+      "type": "text",
+      "group": 9,
+      "sorting_key": 87
+    },
+    {
+      "title": "The Rizzler",
+      "text": "bro thinks he's the Rizzler",
+      "type": "text",
+      "group": 9,
+      "sorting_key": 88
+    },
+    {
+      "title": "Stop glazing",
+      "text": "stop glazing",
+      "type": "text",
+      "group": 9,
+      "sorting_key": 89
+    },
+    {
+      "title": "Glazing crazy",
+      "text": "the glazing is crazy",
+      "type": "text",
+      "group": 9,
+      "sorting_key": 90
+    },
+    {
+      "title": "Delulu",
+      "text": "straight delulu",
+      "type": "text",
+      "group": 9,
+      "sorting_key": 91
+    },
+    {
+      "title": "Mewing streak",
+      "text": "can't talk, I'm on a mewing streak",
+      "type": "text",
+      "group": 10,
+      "sorting_key": 92
+    },
+    {
+      "title": "Looksmaxxing",
+      "text": "looksmaxxing rn",
+      "type": "text",
+      "group": 10,
+      "sorting_key": 93
+    },
+    {
+      "title": "Gigachad",
+      "text": "gigachad energy",
+      "type": "text",
+      "group": 10,
+      "sorting_key": 94
+    }
+  ]
+}
