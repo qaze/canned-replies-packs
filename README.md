@@ -15,6 +15,7 @@ A **pack** is a single JSON file: a themed set of replies, optionally organized 
 | [Dating App Replies](packs/dating-app-replies.json) | Respectful dating app openers, questions, scheduling snippets, safety boundaries, follow-ups, and kind rejection messages. |
 | [Developer PR Review](packs/developer-pr-review.json) | Reusable developer communication snippets for pull requests, review comments, standups, bugs, testing, releases, and incidents. |
 | [Introvert Survival](packs/introvert-survival.json) | Warm boundary-setting replies for declining plans, delayed messages, phone calls, social battery, rescheduling, and leaving early. |
+| [Kaomoji Pack](packs/kaomoji-pack.json) | Type ¯\_(ツ)_/¯ and 29 more kaomoji anywhere from your iPhone keyboard — shrug, table flip, bear, heart eyes — without building text replacements one by one in Settings. |
 | [Marketplace Survival](packs/marketplace-survival.json) | Reply faster without repeatedly typing the same text. Marketplace Survival: 10 ready-to-send replies you can import into Text Expander in one tap. |
 | [Parent Brainrot Translator](packs/parent-brainrot-translator.json) | Parent-friendly teen slang snippets with paired use-it and explain-it replies for aura, cooked, no cap, rizz, delulu, lock in, and more. |
 | [Reaction Pack](packs/reaction-pack.json) | Short reusable chat reactions for agreement, disbelief, approval, disapproval, awkwardness, chaos, congratulations, and sympathy. |
