@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cannedreplies.app/schema/pack.schema.json",
+  "title": "Canned Replies pack",
+  "description": "Import/export collection format for Text Expander Keyboard (iOS). Import via Settings → Import Collection.",
+  "type": "object",
+  "required": ["version", "replies"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "Format version.",
+      "examples": ["1.2"]
+    },
+    "title": {
+      "type": "string",
+      "description": "Pack name. Ignored by the app on import; used by pack directories."
+    },
+    "description": {
+      "type": "string",
+      "description": "What the pack is for. Ignored by the app on import; used by pack directories."
+    },
+    "tags": {
+      "type": "array",
+      "description": "Color-coded groups replies can belong to.",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "integer", "description": "Referenced by replies via `group` / `tag_ids`." },
+          "title": { "type": "string" },
+          "color_index": { "type": "integer", "minimum": 0, "maximum": 19 }
+        }
+      }
+    },
+    "replies": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "text"],
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Short label shown on the keyboard button."
+          },
+          "text": {
+            "type": "string",
+            "description": "Content inserted when tapped. May contain \\n newlines and magic variables like %%DATE%%, %%TIME%%, %%CLIPBOARD%%, %%CURSOR%%, %%RANDOM:a|b|c%%, %%DATE +2d%%, %%DATE:yyyy-MM-dd%%."
+          },
+          "type": {
+            "type": "string",
+            "enum": ["text"],
+            "default": "text",
+            "description": "Only \"text\" can be created from JSON."
+          },
+          "group": {
+            "type": "integer",
+            "description": "A single tag id this reply belongs to."
+          },
+          "tag_ids": {
+            "type": "array",
+            "items": { "type": "integer" },
+            "description": "Multiple tag ids; takes precedence over `group`."
+          },
+          "sorting_key": {
+            "type": "integer",
+            "description": "Display order, ascending. Defaults to 0."
+          }
+        }
+      }
+    }
+  }
+}
